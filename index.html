@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>메뉴 - Vocab App</title>
+  <style>
+    :root{
+      --green:#4CAF50; --red:#FF7043; --yellow:#FDD835;
+      --max-width:520px;
+      --title-size:28px; --body-size:18px;
+      font-family: sans-serif;
+    }
+    body{display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;background:#fafafa}
+    .container{width:90%;max-width:var(--max-width);margin:24px auto;padding:20px}
+    h1{font-size:var(--title-size);margin:0 0 16px}
+    .card{background:white;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.06);padding:20px}
+    .menu{display:flex;flex-direction:column;gap:12px}
+    button{padding:12px;border:0;border-radius:8px;font-size:var(--body-size);cursor:pointer}
+    .btn-green{background:var(--green);color:#fff}
+    .btn-yellow{background:var(--yellow);color:#000}
+  </style>
+</head>
+<body data-page="index">
+  <div class="container">
+    <div class="card">
+      <h1>단어장 메뉴</h1>
+      <div class="menu">
+        <button class="btn-yellow" onclick="location.href='add.html'">단어 추가</button>
+        <button class="btn-green" onclick="location.href='list.html'">단어장 보기</button>
+        <button class="btn-yellow" onclick="location.href='quiz-multiple.html'">객관식 문제</button>
+        <button class="btn-yellow" onclick="location.href='quiz-fill.html'">서술형 문제</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+
+</html>
